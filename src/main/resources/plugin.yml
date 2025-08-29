@@ -1,0 +1,9 @@
+name: AI
+version: 1.0
+main: com.example.ai.AI
+api-version: 1.21
+description: AI Calculator Plugin with Error Solving for Minecraft 1.21.x
+commands:
+  calc:
+    description: Calculate a math expression using AI
+    usage: /calc <expression>
